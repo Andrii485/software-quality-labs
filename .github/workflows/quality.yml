@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: lb7
+        working-directory: lab_7
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -23,7 +23,7 @@ jobs:
         with:
           node-version: '22'
           cache: npm
-          cache-dependency-path: lb7/package-lock.json
+          cache-dependency-path: lab_7/package-lock.json
 
       - name: Install dependencies
         run: npm ci
